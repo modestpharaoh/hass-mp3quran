@@ -1,10 +1,15 @@
 # MP3 Quran for Home Assistant
 
+![MP3 Quran](icon.png)
+
+[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
+[![GitHub Release](https://img.shields.io/github/release/modestpharaoh/hass-mp3quran.svg)](https://github.com/modestpharaoh/hass-mp3quran/releases)
+[![License](https://img.shields.io/github/license/modestpharaoh/hass-mp3quran.svg)](LICENSE)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow.svg?logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/modestpharaoh)
+
 Browse and play Quran recitations from [mp3quran.net](https://mp3quran.net) in Home Assistant — similar to the built-in Radio Browser integration.
 
 Play any of the 114 surahs by many reciters on any media player (VLC, Cast, browser, Music Assistant, etc.).
-
-![MP3 Quran](icon.png)
 
 ## Features
 
@@ -21,11 +26,13 @@ Play any of the 114 surahs by many reciters on any media player (VLC, Cast, brow
 
 ## Install (HACS)
 
-1. Open **HACS → Integrations → ⋮ → Custom repositories**
-2. Add `https://github.com/modestpharaoh/hass-mp3quran` as category **Integration**
-3. Install **MP3 Quran**
-4. Restart Home Assistant
-5. Go to **Settings → Devices & services → Add integration → MP3 Quran**
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=modestpharaoh&repository=hass-mp3quran&category=integration)
+
+1. Click the button above, or open **HACS → Integrations**, search for **MP3 Quran**, and install it (if not yet in the default store, add `https://github.com/modestpharaoh/hass-mp3quran` via **⋮ → Custom repositories** as category **Integration**).
+2. Restart Home Assistant.
+3. Click the button below to add the integration, or go to **Settings → Devices & services → Add integration → MP3 Quran**.
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=mp3quran)
 
 ## Usage
 
@@ -216,6 +223,12 @@ pytest tests/ -q
 ## Attribution
 
 Audio streams and catalog data are provided by [mp3quran.net](https://mp3quran.net). This project is not affiliated with mp3quran.net.
+
+## Support My Work
+
+If you find this integration helpful, please consider giving the repository a ⭐ star on GitHub and supporting its development:
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow.svg?logo=buy-me-a-coffee&logoColor=white)](https://buymeacoffee.com/modestpharaoh)
 
 ## License
 
